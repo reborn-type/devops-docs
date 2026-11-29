@@ -6,4 +6,4 @@ def format_status(version: str, deployed: bool) -> str:
     return f"{version}: {state}"
 
 if __name__ == "__main__":
-   print(format_status("1.0", deployed=True))
+    print(format_status("1.0", deployed=True))
